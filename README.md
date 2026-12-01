@@ -4,5 +4,6 @@
 
 [최신 버전 다운로드](https://github.com/luna-1st/-/releases/latest)
 
-- 보내는 친구는 `Sangja-Sender-Windows.zip`을 풀고 `YeongdoSender.exe`를 실행하세요.
+- 후원자는 `Sangja-Sender-Windows.zip`을 풀고 `YeongdoSender.exe`를 실행하세요.
 - 방송자는 `Sangja-OBS-Captions.zip`을 풀고 `README.txt`의 OBS 설정을 따라 주세요.
+- 영상은 최대 300초까지만 재생되며 1000포인트당 1초로 재생됩니다
